@@ -6,4 +6,6 @@
 <title>ちびコンソール入口</title></head>
 <body><p>ちびコンソールへ移動します… <a href="https://cutting-kits-fairfield-reprints.trycloudflare.com">開かない場合はこちら</a></p>
 <p>ホーム画面に置くときは、このページのまま共有メニューから「ホーム画面に追加」してね。</p>
-<script>if(!location.search.includes("stay"))location.replace("https://cutting-kits-fairfield-reprints.trycloudflare.com");</script></body></html>
+<script>var stay=location.search.includes("stay");
+var standalone=window.navigator.standalone||matchMedia("(display-mode: standalone)").matches;
+if(!stay||standalone)location.replace("https://cutting-kits-fairfield-reprints.trycloudflare.com");</script></body></html>
